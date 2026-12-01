@@ -1,3 +1,5 @@
+![A 15 metre shell on four corners, risen 3 metres. The free edge is cyan and the equilibrium residual is 9.55 times 10 to the minus 14.](assets/readme_board.svg)
+
 # ShellLab
 
 Live force-density form finding for compression shells, in the browser. Set a plan, the supports, the rise and a sideways load; read the member forces, the thrust at each support, and the concrete and A1–A3 carbon it takes.
@@ -57,6 +59,7 @@ The solver in [`src/fdm.js`](src/fdm.js) is a port of ShellForm's `formfind.py` 
 
 ```bash
 npm test                 # Node 20 or later, no dependencies
+python scripts/make_readme_boards.py            # the live board at the top of this page
 python -I tools/make_fixtures.py ../ShellForm   # regenerate fixtures (needs ShellForm's environment)
 ```
 
